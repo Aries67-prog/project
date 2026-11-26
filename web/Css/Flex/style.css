@@ -1,0 +1,87 @@
+body{
+    background-image: linear-gradient(to bottom,green,blue);
+}
+.form-main{
+    width: 600px;
+    height: 550px;
+    background-color: white;
+    align-items: center;
+    margin-left: 250px;
+    margin-top: 50px;
+}
+h1{
+    font-size: 20px;
+    padding-top: 30px;
+    padding-left: 70px;
+    font-family: sans-serif;
+}
+.total{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+
+    
+}
+label{
+    font-size: 12px;
+}
+.label1{
+    padding-left: 25px;
+    font-weight: 200;
+}
+input{
+    width: 200px;
+      border: none;
+    background-color: rgba(197, 195, 195, 0.774);
+}
+.input1{
+    margin-left: 27px;
+    height: 30px;
+}
+.input1::placeholder{
+    padding-left: 10px
+}
+.label2{
+   padding-left: 25px;
+    font-weight: 200; 
+}
+.input2{
+   margin-left: 27px;
+    height: 30px;
+} 
+.input2::placeholder{
+     padding-left: 10px
+}
+.label3{
+    
+    padding-left: 25px;
+    font-weight: 200; 
+}
+.input3{
+    margin-left: 27px;
+    height: 30px; 
+}
+.label4{
+ padding-left: 25px;
+    font-weight: 200;
+}
+.input4{
+    margin-left: 27px;
+    width: 450px;
+    height: 200px; 
+
+}
+.btn{
+    margin-top: 120px;
+    margin-left: 255px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    border-style: none;
+     background-image: linear-gradient(to bottom,green,blue);
+    color: white;
+    border-radius: 2%;
+    text-decoration: none;
+    font-size: 20px;
+
+}
